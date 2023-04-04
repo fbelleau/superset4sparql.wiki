@@ -2,7 +2,7 @@ Welcome to the superset4sparql wiki!
 
 # Gallery
 
-## Submit a SPARQL query and show the results in SQL Lab
+## Submit a SPARQL query and show the results using SQL Lab
 
 ```
 SELECT ?a ?al ?j ?jl
@@ -17,7 +17,28 @@ WHERE {
 
 ### With QLever
 
+<img width="900" alt="image" src="https://user-images.githubusercontent.com/995409/229845855-300aaf36-070f-4988-8fda-108dfec9fab0.png">
+
 ### With Superset
+
+<img width="1427" alt="image" src="https://user-images.githubusercontent.com/995409/229846273-7e1f4980-76cb-4e06-b297-97369bf5aa3a.png">
+
+## Get the list of tables, the list of rdf:type in the RDF graph
+
+```
+SELECT DISTINCT ?t 
+WHERE { 
+    ?s a ?t .
+}
+```
+
+### With QLever
+
+<img width="873" alt="image" src="https://user-images.githubusercontent.com/995409/229847247-50967a48-5ba8-4bdd-a358-924593163824.png">
+
+### With Superset
+
+<img width="523" alt="image" src="https://user-images.githubusercontent.com/995409/229847414-9d202f01-4ffd-4846-9dbc-9e355706c1fa.png">
 
 
 
