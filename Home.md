@@ -1,6 +1,6 @@
 Welcome to the superset4sparql wiki!
 
-# Gallery
+# Gallery of implemented functionalities
 
 ## Submit a SPARQL query
 
