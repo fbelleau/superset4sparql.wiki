@@ -41,5 +41,26 @@ WHERE {
 <img width="523" alt="image" src="https://user-images.githubusercontent.com/995409/229847414-9d202f01-4ffd-4846-9dbc-9e355706c1fa.png">
 
 
+## Preview the schema of a rdf:type graph
+
+```
+SELECT ?s ?p ?o
+WHERE { 
+    ?s a ?t .
+    ?s ?p ?o .
+
+    FILTER(?t = <http://bio2rdf.org/bibtex#Journal>) .
+}
+LIMIT 1001
+```
+
+### With QLever
+
+<img width="865" alt="image" src="https://user-images.githubusercontent.com/995409/229873062-e171508d-d58e-4c4d-bac2-e76af6924d63.png">
+
+
+### With Superset
+
+<img width="1433" alt="image" src="https://user-images.githubusercontent.com/995409/229871995-223506db-48f9-422d-a1c9-bef309e8651f.png">
 
 
