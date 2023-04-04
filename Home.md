@@ -2,7 +2,9 @@ Welcome to the superset4sparql wiki!
 
 # Gallery
 
-## Submit a SPARQL query and show the results using SQL Lab
+## Submit a SPARQL query
+
+Submit a SPARQL query and show the results using SQL Lab
 
 ```
 SELECT ?a ?al ?j ?jl
@@ -23,7 +25,9 @@ WHERE {
 
 <img width="1427" alt="image" src="https://user-images.githubusercontent.com/995409/229846273-7e1f4980-76cb-4e06-b297-97369bf5aa3a.png">
 
-## Get the list of tables, the list of rdf:type in the RDF graph
+## List rdf:type
+
+Get the list of tables, the list of rdf:type in the RDF graph
 
 ```
 SELECT DISTINCT ?t 
@@ -41,7 +45,9 @@ WHERE {
 <img width="523" alt="image" src="https://user-images.githubusercontent.com/995409/229847414-9d202f01-4ffd-4846-9dbc-9e355706c1fa.png">
 
 
-## Preview the schema of a rdf:type graph
+## Preview a rdf:type
+
+Preview the schema of a rdf:type graph
 
 ```
 SELECT ?s ?p ?o
