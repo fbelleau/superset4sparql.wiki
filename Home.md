@@ -70,3 +70,26 @@ LIMIT 1001
 <img width="1433" alt="image" src="https://user-images.githubusercontent.com/995409/229871995-223506db-48f9-422d-a1c9-bef309e8651f.png">
 
 
+## List predicates
+
+List predicates of a rdf:type graph
+
+```
+SELECT DISTINCT ?p
+WHERE { 
+    ?s a ?t .
+    ?s ?p ?o .
+
+    FILTER(?t = <http://bio2rdf.org/bibtex#Article>) .
+}
+LIMIT 1001
+```
+
+### With QLever
+
+<img width="865" alt="image" src="https://user-images.githubusercontent.com/995409/229876903-92b857f6-1435-4a5a-b4bb-101f83a27244.png">
+
+### With Superset
+
+<img width="413" alt="image" src="https://user-images.githubusercontent.com/995409/229877222-7bb7e671-d6fc-487a-a6f0-d4f13d0378b5.png">
+
